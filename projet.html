@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Projets | Alimatou Sadiya Diallo</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">AS.Diallo</div>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html" class="active">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="intro-projets">
+            <h1>Mes Réalisations</h1>
+            <p>Découvrez mes travaux académiques en génie logiciel et administration réseaux.</p>
+
+            <div class="search-container">
+                <form class="search-form">
+                    <input type="text" placeholder="Rechercher par technologie (ex: Cisco, HTML...)" required>
+                    <button type="submit" class="btn-small">Rechercher</button>
+                </form>
+            </div>
+        </section>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+                <div class="project-info">
+                    <img src="images/embarque.jpg.jpeg" alt="Système Embarqué ">
+                    <h3>Système Embarqué </h3>
+                    <p>Conception d'un système automatisé basé sur une architecture microcontrôleur. Ce projet
+                        consistait à intégrer différents capteurs pour collecter des données environnementales en temps
+                        réel et programmer une logique de traitement autonome.</p>
+
+                    <span class="tech">C / Arduino / Électronique</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="images/business.jpg.jpeg" alt="Projet Innovation et Entrepreneuriat">
+                <div class="project-info">
+                    <h3>Innovation & Entrepreneuriat</h3>
+                    <p>Développement d'une vision globale de la technologie au service du business. Ce projet inclut une
+                        étude de marché approfondie et la création d'un business plan pour une solution numérique
+                        innovante répondant à un besoin réel.</p>
+                    <span class="tech">Business Plan / Analyse / Stratégie</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="images/resteaurant.png" alt="Site Web Restaurant">
+                <div class="project-info">
+                    <h3>Délice Resto : Interface Gastronomique</h3>
+                    <p>Réalisation d'un site vitrine multipage entièrement responsive. Utilisation de Flexbox et CSS
+                        Grid pour garantir une expérience utilisateur fluide et un design moderne adapté à tous les
+                        types d'écrans.</p>
+                    <span class="tech">HTML5 / CSS3 / Responsive Design</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="images/entretien.jpg" alt="Simulation d'Entretien">
+                <div class="projet-info">
+                    <h3>Expert Interview</h3>
+                    <p>Développement d'une interface interactive permettant aux étudiants de simuler des sessions
+                        d'entretien technique. Le projet met l'accent sur l'interactivité et la clarté de la
+                        présentation des questions.</p>
+                    <span class=" tech">developpement personel</span>
+                </div>
+            </article>
+
+        </div>
+
+        <section class="project-request">
+            <div class="form-wrapper">
+                <h2>Vous avez un projet en tête ?</h2>
+                <p>Besoin d'une architecture réseau sécurisée ou d'une application web ? Décrivez-moi vos besoins
+                    ci-dessous.</p>
+                <form class="main-form">
+                    <div class="form-group">
+                        <label for="type-projet">Domaine concerné</label>
+                        <select id="type-projet" required>
+                            <option value="">-- Choisissez une option --</option>
+                            <option value="web">Développement Web</option>
+                            <option value="reseau">Administration Réseau / Cisco</option>
+
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="desc">Description de votre besoin</label>
+                        <textarea id="desc" rows="5" placeholder="Décrivez votre projet en quelques mots..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Envoyer la demande</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Alimatou Sadiya Diallo - L2 Génie Logiciel & Réseaux</p>
+    </footer>
+
+</body>
+
+</html>
